@@ -1,5 +1,19 @@
 {
     "version": "0.2.0",
     "configurations": [
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "tenant": "0644b274-b721-47f7-a667-9b6dfb7a87a2",
+            "environmentType": "Sandbox",
+            "environmentName": "BC-DEV-Sandbox",
+            "startupObjectId": 50200,       // zeigt auf die Startseite Assignment List
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true
+        }
     ]
 }

@@ -1,9 +1,15 @@
 {
   "folders": [
     {
+      "name": "MB820Project2",
       "path": "MB820Project2"
     },
     {
+      "name": "src",
+      "path": "../../AL Training/MB820DAY5/src"
+    },
+    {
+      "name": ".AL-Go",
       "path": ".AL-Go"
     }
   ],
